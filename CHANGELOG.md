@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/datahub-project/datahub-skills/compare/v1.4.1...v1.5.0) (2026-08-11)
+
+
+### Features
+
+* add datahub-sql-workflow skill ([#149](https://github.com/datahub-project/datahub-skills/issues/149)) ([c3c76a6](https://github.com/datahub-project/datahub-skills/commit/c3c76a6d26d7ed61cb875219ffa82a50cd144a93))
+
 ## [1.4.1](https://github.com/datahub-project/datahub-skills/compare/v1.4.0...v1.4.1) (2026-04-21)
 
 
